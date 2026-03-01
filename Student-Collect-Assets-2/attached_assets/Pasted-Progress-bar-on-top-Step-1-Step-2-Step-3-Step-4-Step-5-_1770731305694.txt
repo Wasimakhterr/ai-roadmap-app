@@ -1,0 +1,249 @@
+Progress bar on top:
+
+Step 1 → Step 2 → Step 3 → Step 4 → Step 5 → Generate Roadmap
+
+
+Each step should have:
+
+Back button
+
+Next button
+
+Save progress automatically
+
+Clean card layout in center
+
+🥇 STEP 1 — Basic Information
+Screen title:
+
+“Tell us about yourself”
+
+Fields:
+
+Full Name (optional text input)
+
+Age (number input, optional)
+
+Country (dropdown with search)
+
+Current Education Level (dropdown)
+
+School
+
+Diploma
+
+Bachelor’s
+
+Master’s
+
+Graduate
+
+Degree / Stream (text or dropdown)
+Example: B.Tech CSE, Commerce, Arts
+
+Current Year (dropdown)
+
+1st year
+
+2nd year
+
+3rd year
+
+Final year
+
+Completed
+
+Button:
+
+Next →
+
+🎯 STEP 2 — Career Interest & Dream
+Title:
+
+“Your career direction”
+
+Fields:
+
+Main Field of Interest (multi-select cards)
+
+AI / Data Science
+
+Web Development
+
+Government Job
+
+Business / Startup
+
+Design
+
+Other
+
+Secondary Interests (optional multi-select)
+
+Dream Job / Target Role (text input)
+Example: AI Engineer, IAS, Founder
+
+Preferred Work Country (dropdown)
+
+India
+
+USA
+
+Remote
+
+Any
+
+Career Priority (select one)
+
+High salary
+
+Passion
+
+Job security
+
+Abroad opportunity
+
+Entrepreneurship
+
+Buttons:
+
+Back ←  Next →
+
+🧠 STEP 3 — Current Skills & Experience
+Title:
+
+“Your current skills”
+
+Fields:
+
+Technical Skills (tag input)
+Example: Python, HTML, Excel
+
+Skill Level (radio buttons)
+
+Beginner
+
+Intermediate
+
+Advanced
+
+Certifications completed (optional text)
+
+Projects built (optional textarea)
+
+⏱ STEP 4 — Time, Budget & Resources
+Title:
+
+“Your learning capacity”
+
+Fields:
+
+Study time per day (select)
+
+1 hour
+
+2 hours
+
+3–4 hours
+
+5+ hours
+
+Budget for learning (radio)
+
+Only free resources
+
+Low budget
+
+Can buy courses
+
+Device availability (radio)
+
+Mobile only
+
+Laptop available
+
+Internet quality (optional select)
+
+Slow
+
+Average
+
+Fast
+
+🚀 STEP 5 — Goals & Timeline
+Title:
+
+“Your future goals”
+
+Fields:
+
+When do you want your first job? (select)
+
+3 months
+
+6 months
+
+1 year
+
+2+ years
+
+Long-term goal (5–10 years) (textarea)
+Example: Senior AI Engineer in USA, Own startup
+
+Preferred learning style (multi-select)
+
+Video
+
+Reading
+
+Practice/projects
+
+Risk level (radio)
+
+Safe job
+
+Moderate
+
+High risk / startup
+
+🧠 FINAL STEP — Generate Roadmap Screen
+Show summary card:
+
+“Review your profile”
+
+Display all entered info
+
+Buttons:
+
+Edit
+
+Generate My AI Career Roadmap
+
+On click:
+
+Show loading animation:
+
+Analyzing your profile...
+Building your personalized roadmap...
+This may take 10–20 seconds.
+
+
+Then redirect to:
+
+➡ Roadmap Result Page
+
+🎨 UI DESIGN RULES (Important)
+
+Centered rounded card layout
+
+Soft gradient background
+
+Large readable fonts
+
+Progress bar at top
+
+Smooth step transition animation
+
+Mobile-first responsive design
+
+This will make your app look like:
